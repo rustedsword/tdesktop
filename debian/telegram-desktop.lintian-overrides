@@ -1,0 +1,2 @@
+# Resolute's libsrtp2 is older than the 2.8.0 tg_owt accepts, so tg_owt links its bundled libsrtp there.
+telegram-desktop: embedded-library srtp [usr/bin/Telegram]
